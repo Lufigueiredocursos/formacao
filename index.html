@@ -10,6 +10,13 @@
 <meta property="og:description" content="Estude o luto com a profundidade que a clínica exige, ao lado de quem também ama estudar. Dois anos de acesso, encontros ao vivo semanais e supervisão clínica mensal.">
 <meta property="og:type" content="website">
 <meta property="og:image" content="assets/lu-hero.jpg">
+<!-- Meta Pixel (Psicólogos / Cursos — Lu Figueiredo) -->
+<script>
+!function(f,b,e,v,n,t,s){if(f.fbq)return;n=f.fbq=function(){n.callMethod?n.callMethod.apply(n,arguments):n.queue.push(arguments)};if(!f._fbq)f._fbq=n;n.push=n;n.loaded=!0;n.version='2.0';n.queue=[];t=b.createElement(e);t.async=!0;t.src=v;s=b.getElementsByTagName(e)[0];s.parentNode.insertBefore(t,s)}(window,document,'script','https://connect.facebook.net/en_US/fbevents.js');
+fbq('init','1883728885469230');fbq('track','PageView');
+</script>
+<noscript><img height="1" width="1" style="display:none" src="https://www.facebook.com/tr?id=1883728885469230&ev=PageView&noscript=1"/></noscript>
+<!-- End Meta Pixel -->
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Jost:wght@300;400;500;600&family=Mulish:wght@400;500;600;700&display=swap" rel="stylesheet">
@@ -602,6 +609,10 @@ footer ul a:hover{color:var(--accent)}
   }, {threshold:.6});
   document.querySelectorAll('.num[data-to]').forEach(function(el){ cio.observe(el); });
 })();
+</script>
+<script>
+/* Dispara InitiateCheckout quando clicam nos botões que levam ao checkout da Eduzz */
+document.querySelectorAll('a[href*="chk.eduzz.com"]').forEach(function(a){a.addEventListener('click',function(){if(window.fbq){fbq('track','InitiateCheckout');}});});
 </script>
 </body>
 </html>
