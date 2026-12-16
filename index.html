@@ -181,6 +181,22 @@ header.nav{position:sticky;top:0;z-index:50;background:color-mix(in srgb,var(--b
 .bonus .b p{font-size:15px;color:var(--muted)}
 @media(max-width:780px){.bonus{grid-template-columns:1fr}}
 
+/* depoimentos */
+.depo-grid{display:grid;grid-template-columns:repeat(2,1fr);gap:22px;margin-top:12px}
+.depo{background:var(--surface-2);border:1px solid var(--line);border-radius:16px;padding:30px 28px;display:flex;flex-direction:column}
+.depo .stars{color:var(--accent);font-size:15px;letter-spacing:3px;margin-bottom:14px}
+.depo blockquote{margin:0 0 20px;font-size:16px;color:var(--ink);line-height:1.68;font-style:italic;flex:1}
+.depo .who{font-family:"Jost",sans-serif;font-weight:500;color:var(--accent);font-size:15px;letter-spacing:.02em}
+.depo .who span{display:block;color:var(--muted);font-size:12.5px;font-weight:400;letter-spacing:.04em;margin-top:2px;text-transform:uppercase}
+@media(max-width:720px){.depo-grid{grid-template-columns:1fr}}
+.depo-short{display:grid;grid-template-columns:repeat(4,1fr);gap:16px;margin-top:22px}
+.depo-s{background:var(--surface);border:1px solid var(--line);border-radius:14px;padding:20px 20px}
+.depo-s .stars{color:var(--accent);font-size:12px;letter-spacing:2px;display:block;margin-bottom:10px}
+.depo-s blockquote{margin:0 0 12px;font-size:14.5px;font-style:italic;color:var(--ink);line-height:1.55}
+.depo-s b{font-family:"Jost",sans-serif;font-weight:500;color:var(--muted);font-size:12.5px;letter-spacing:.03em}
+@media(max-width:860px){.depo-short{grid-template-columns:repeat(2,1fr)}}
+@media(max-width:520px){.depo-short{grid-template-columns:1fr}}
+
 /* faq */
 .faq{max-width:780px;margin:0 auto}
 .faq details{border-bottom:1px solid var(--line);padding:4px 0}
@@ -442,6 +458,51 @@ footer ul a:hover{color:var(--accent)}
       <p>Ela leva a formação continuada a sério: construiu sua trajetória sobre a leitura constante da literatura científica e sobre formação em abordagens como a Terapia Cognitivo-Comportamental, a Terapia Comportamental Dialética e a tanatologia, sempre guiada pela Prática Baseada em Evidências.</p>
       <p>À frente do podcast <strong>Luto com PBE</strong>, Lu aprofunda o luto com a mesma base científica que sustenta cada aula desta Formação. Conduzir psicólogas dedicadas é, para ela, caminhar ao lado de quem também ama estudar.</p>
       <a href="https://lufigueiredoeducacao.com.br" class="btn btn-ghost" style="margin-top:8px">Conhecer o podcast Luto com PBE</a>
+    </div>
+  </div>
+</section>
+
+<!-- DEPOIMENTOS -->
+<section id="depoimentos" class="surface">
+  <div class="wrap">
+    <div class="section-head center reveal">
+      <span class="eyebrow">Depoimentos de quem já fez</span>
+      <h2 class="block-title">Psicólogas que levaram o estudo a sério e hoje atendem o luto com segurança.</h2>
+      <p class="lead">Veja o que dizem alunas da Formação em Psicologia do Luto sobre a experiência e sobre o que mudou na clínica delas.</p>
+    </div>
+
+    <div class="depo-grid">
+      <div class="depo reveal">
+        <span class="stars">★★★★★</span>
+        <blockquote>“Sou psicóloga, trabalho com enlutados, e poder fazer essa formação me trouxe muito mais conhecimento e segurança para o meu trabalho. A qualidade das aulas, dos materiais e do conteúdo é da melhor. As aulas de tira-dúvidas, os encontros ao vivo, tanta troca com pessoas reais! Além de me sentir mais preparada para os atendimentos, mudou a minha visão do meu negócio e da importância de oferecer o melhor no que eu faço.”</blockquote>
+        <div class="who">Sarah Teixeira<span>Psicóloga · aluna da Formação</span></div>
+      </div>
+      <div class="depo reveal">
+        <span class="stars">★★★★★</span>
+        <blockquote>“Desejo que todos que puderem investir na formação o façam, pois não é só a questão do luto que é trabalhada, mas a relação terapêutica, o acolhimento e outras questões que trazem mais segurança também para o atendimento de outras demandas. Os materiais são uma mini biblioteca muito rica, com artigos bem garimpados. Obrigada pela entrega!”</blockquote>
+        <div class="who">Simone Dias<span>Psicóloga · aluna da Formação</span></div>
+      </div>
+      <div class="depo reveal">
+        <span class="stars">★★★★★</span>
+        <blockquote>“Sou da primeira turma da Formação e, de lá para cá, meu consultório não somente cresceu, como também se tornou rentável. Vivo 100% dos atendimentos online, grande parte com pacientes enlutados que vêm das redes sociais. A Formação me preparou tecnicamente e me deu um norte para a criação de conteúdo. A melhor escolha foi essa Formação.”</blockquote>
+        <div class="who">Aluna da Formação<span>Primeira turma · 2022</span></div>
+      </div>
+      <div class="depo reveal">
+        <span class="stars">★★★★★</span>
+        <blockquote>“O curso foi maravilhoso, tanto do ponto de vista científico como didático. Tudo muito organizado e bem estruturado. A professora Lu passa a sua bagagem teórica e a prática da clínica da psicologia do luto com muita coerência, sapiência e paciência.”</blockquote>
+        <div class="who">Rosângela Verônica dos Santos<span>Psicóloga · aluna da Formação</span></div>
+      </div>
+    </div>
+
+    <div class="depo-short">
+      <div class="depo-s reveal"><span class="stars">★★★★★</span><blockquote>“Acima das expectativas! Conteúdo de peso. Sensacional!”</blockquote><b>Vânia Santiago</b></div>
+      <div class="depo-s reveal"><span class="stars">★★★★★</span><blockquote>“Superou todas as expectativas. Aprendi bastante. Você foi atenciosa, didática e profissional.”</blockquote><b>Nielle Regina Brasil</b></div>
+      <div class="depo-s reveal"><span class="stars">★★★★★</span><blockquote>“A entrega da Lu é muito grande. O valor que pagamos é até pouco diante de tudo que ela entrega.”</blockquote><b>Daniele Nogueira</b></div>
+      <div class="depo-s reveal"><span class="stars">★★★★★</span><blockquote>“Moro no Panamá, mas sempre vale a pena madrugar para aprender tanto com a Lu.”</blockquote><b>Ilda de Castillo · Panamá</b></div>
+      <div class="depo-s reveal"><span class="stars">★★★★★</span><blockquote>“Que aula enriquecedora, simplesmente sensacional.”</blockquote><b>Maria Fernanda Raupp</b></div>
+      <div class="depo-s reveal"><span class="stars">★★★★★</span><blockquote>“Aula maravilhosa! Só tenho a agradecer, muito conhecimento.”</blockquote><b>Rayssa Palermo</b></div>
+      <div class="depo-s reveal"><span class="stars">★★★★★</span><blockquote>“Excelente, Lu! Como sempre, muito didática e comprometida com a entrega.”</blockquote><b>Sarah Barros</b></div>
+      <div class="depo-s reveal"><span class="stars">★★★★★</span><blockquote>“Amei essa aula. Faz eu me apaixonar ainda mais pela minha profissão.”</blockquote><b>Karen Priscilla</b></div>
     </div>
   </div>
 </section>
